@@ -1,0 +1,35 @@
+{
+  "downloaded_at_utc": "2026-10-20T20:38:50.047905+00:00",
+  "currency": "USD",
+  "method": "Last available daily Adj Close each completed month; no interpolation or forward fill",
+  "observations": 61,
+  "monthly_return_periods": 60,
+  "first_date": "2021-09-30",
+  "last_date": "2026-09-30",
+  "sources": {
+    "BIL": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BIL?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits",
+      "field": "indicators.adjclose[0].adjclose",
+      "sha256": "02f08855cb9523b176ef9fcf721771317462a2b47e831af8adcbb04a941ffd8a",
+      "history_page": "https://finance.yahoo.com/quote/BIL/history/"
+    },
+    "IEF": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits",
+      "field": "indicators.adjclose[0].adjclose",
+      "sha256": "480c9369fb0142807d6b7d1cb3c1bc9c34f1aa10506b32c6ff9ee37d4107cc3c",
+      "history_page": "https://finance.yahoo.com/quote/IEF/history/"
+    },
+    "LQD": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQD?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits",
+      "field": "indicators.adjclose[0].adjclose",
+      "sha256": "25120f37452baf35972914349f0418da3c6f66b9358edc7b600ab20cefe202a9",
+      "history_page": "https://finance.yahoo.com/quote/LQD/history/"
+    },
+    "VT": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits",
+      "field": "indicators.adjclose[0].adjclose",
+      "sha256": "ed41518efa08172b17e0ea6955000d2a8f02f910ed6cebdc7e70385ccd53d1c3",
+      "history_page": "https://finance.yahoo.com/quote/VT/history/"
+    }
+  }
+}

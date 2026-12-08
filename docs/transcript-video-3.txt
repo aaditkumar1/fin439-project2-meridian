@@ -1,0 +1,26 @@
+[0:00]
+This is my portfolio committee app, running live. I used ChatGPT Codex to build its first version, and Claude, from Anthropic, to add the stress tests, write my changed-input test, and draft my documents and these notes. The analysis and the decision are mine. This is education, not investment advice.
+
+[0:26]
+My recommendation is to pilot, not adopt: one quarter of paper monitoring with zero percent live. The paper portfolio is twenty-five percent BIL, twenty-five LQD and fifty VT, within twenty to twenty-five percent BIL and LQD, and fifty to fifty-five VT.
+
+[0:46]
+Both simple baselines, equal weight and inverse volatility, fail the six and a half percent return hurdle. The sixty-forty benchmark fails the cash reserve rule. My portfolio passes every rule, but with only twelve basis points of cushion.
+
+[1:08]
+The stress tests show the answer holds when I change the equity estimate or the costs, or use the Treasury yield for bonds. A shorter window moves fifteen points of weight, so I treat the weights as a range.
+
+[1:29]
+The real issue is S9. The CIO said no calendar-year loss above ten percent, but my portfolio lost thirteen point one percent in 2022. If S9 is enforced at ten percent, the app says stop.
+
+[1:47]
+If you approve more turnover, the answer is sixty percent BIL and forty percent VT, but that needs sixty percent turnover. Only this committee can make that trade-off.
+
+[2:02]
+And if the equity return estimate falls seven points, nothing passes and the process stops.
+
+[2:10]
+I'll monitor these triggers monthly, including thin headroom, unstable weights, the loss rule, and the ten-year yield at five point oh five percent.
+
+[2:22]
+If S9 is set at ten percent and extra turnover is declined, I would reject the process. If the pilot quarter passes on new data, I would propose a phased live allocation. So, three votes: approve the paper quarter, define S9, and decide on turnover above twenty-five percent. Thank you.

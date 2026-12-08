@@ -1,0 +1,1364 @@
+{
+  "as_of": "2026-10-29",
+  "signal": {
+    "vintage": "2026-10-29",
+    "observation": "2026-10-28",
+    "yield_pct": 5.05,
+    "review_threshold_pct": 5,
+    "duration_review": true,
+    "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS10&vintage_date=2026-10-29"
+  },
+  "cases": {
+    "Base": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.032236966861347166,
+          "cost": 0.0005,
+          "net": 0.031736966861347166,
+          "headroom_bp": -332.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.033318978879725895,
+          "cost": 0.0009255624548350997,
+          "net": 0.0323934164248908,
+          "headroom_bp": -326.06583575109204,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.25,
+            "VT": 0.5
+          },
+          "gross": 0.06644681199984756,
+          "cost": 0.00025,
+          "net": 0.06619681199984756,
+          "headroom_bp": 11.96811999847558,
+          "volatility": 0.09548438652528739,
+          "turnover": 0.25,
+          "worst_12m": -0.1567071247310664,
+          "worst_year": 2022,
+          "worst_year_return": -0.13126870022531217,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 45,
+      "approval_diagnostic": null,
+      "window_shift_pp": 15.000000000000002,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": true,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "Equity estimate +1 pp": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 1,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.12895228135291573,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.03473696686134717,
+          "cost": 0.0005,
+          "net": 0.03423696686134717,
+          "headroom_bp": -307.6303313865283,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.03361390150775056,
+          "cost": 0.0009255624548350997,
+          "net": 0.03268833905291546,
+          "headroom_bp": -323.1166094708454,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.07414737375547867,
+          "cost": 0.0,
+          "net": 0.07414737375547867,
+          "headroom_bp": 91.47373755478667,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.25,
+            "VT": 0.5
+          },
+          "gross": 0.07144681199984756,
+          "cost": 0.00025,
+          "net": 0.07119681199984756,
+          "headroom_bp": 61.96811999847562,
+          "volatility": 0.09548438652528739,
+          "turnover": 0.25,
+          "worst_12m": -0.1567071247310664,
+          "worst_year": 2022,
+          "worst_year_return": -0.13126870022531217,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 56,
+      "approval_diagnostic": null,
+      "window_shift_pp": 15.000000000000002,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "Equity estimate -1 pp": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": -1,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.10895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.029736966861347164,
+          "cost": 0.0005,
+          "net": 0.029236966861347163,
+          "headroom_bp": -357.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.03302405625170124,
+          "cost": 0.0009255624548350997,
+          "net": 0.03209849379686614,
+          "headroom_bp": -329.01506203133863,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06214737375547867,
+          "cost": 0.0,
+          "net": 0.06214737375547867,
+          "headroom_bp": -28.52626244521331,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.2,
+            "VT": 0.55
+          },
+          "gross": 0.06729742544952719,
+          "cost": 0.00024999999999999995,
+          "net": 0.06704742544952719,
+          "headroom_bp": 20.47425449527185,
+          "volatility": 0.09860460428175478,
+          "turnover": 0.24999999999999997,
+          "worst_12m": -0.15659839864581382,
+          "worst_year": 2022,
+          "worst_year_return": -0.13126131402100324,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 30,
+      "approval_diagnostic": null,
+      "window_shift_pp": 20.000000000000007,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "IEF anchored to DGS10 yield": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": true
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": 0.050499999999999996,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.04933374166161863,
+          "cost": 0.0005,
+          "net": 0.04883374166161863,
+          "headroom_bp": -161.66258338381374,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.03724985401345934,
+          "cost": 0.0009255624548350997,
+          "net": 0.03632429155862424,
+          "headroom_bp": -286.75708441375764,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.25,
+            "VT": 0.5
+          },
+          "gross": 0.06644681199984756,
+          "cost": 0.00025,
+          "net": 0.06619681199984756,
+          "headroom_bp": 11.96811999847558,
+          "volatility": 0.09548438652528739,
+          "turnover": 0.25,
+          "worst_12m": -0.1567071247310664,
+          "worst_year": 2022,
+          "worst_year_return": -0.13126870022531217,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 56,
+      "approval_diagnostic": null,
+      "window_shift_pp": 15.000000000000002,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": true,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "Shorter window (36 months)": {
+      "inputs": {
+        "months": 36,
+        "vt_shift_pp": 0,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 36,
+        "first_return": "2023-10-31",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.043659669831086566,
+          "volatility": 0.002134843989789003
+        },
+        "IEF": {
+          "return": 0.030695581062846054,
+          "volatility": 0.06660164479189999
+        },
+        "LQD": {
+          "return": 0.04842837929543102,
+          "volatility": 0.07822455257964252
+        },
+        "VT": {
+          "return": 0.20247150561027988,
+          "volatility": 0.11708908506578845
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.08131378394991087,
+          "cost": 0.0005,
+          "net": 0.08081378394991087,
+          "headroom_bp": 158.1378394991087,
+          "volatility": 0.05884332105159557,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.9280072426736748,
+            "IEF": 0.02974627264375766,
+            "LQD": 0.02532645594214805,
+            "VT": 0.01692002874041946
+          },
+          "gross": 0.04608191184786096,
+          "cost": 0.0009577535153174324,
+          "net": 0.045124158332543525,
+          "headroom_bp": -198.75841667456478,
+          "volatility": 0.00608967275720131,
+          "turnover": 0.9577535153174325,
+          "worst_12m": -0.009352076247226448,
+          "worst_year": 2022,
+          "worst_year_return": 0.0004674744304982763,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.14085425508434032,
+          "cost": 0.0,
+          "net": 0.14085425508434032,
+          "headroom_bp": 758.5425508434032,
+          "volatility": 0.0945393027589092,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.4,
+            "VT": 0.35
+          },
+          "gross": 0.101151296139542,
+          "cost": 0.00025,
+          "net": 0.100901296139542,
+          "headroom_bp": 359.01296139542,
+          "volatility": 0.06660758755880139,
+          "turnover": 0.25,
+          "worst_12m": -0.15748252422821973,
+          "worst_year": 2022,
+          "worst_year_return": -0.13146038509815733,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 110,
+      "approval_diagnostic": null,
+      "window_shift_pp": 15.000000000000002,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "Trading cost 100 bp": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 100,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.032236966861347166,
+          "cost": 0.005,
+          "net": 0.027236966861347165,
+          "headroom_bp": -377.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.033318978879725895,
+          "cost": 0.009255624548350997,
+          "net": 0.0240633543313749,
+          "headroom_bp": -409.36645668625107,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.2,
+            "VT": 0.55
+          },
+          "gross": 0.07279742544952719,
+          "cost": 0.0024999999999999996,
+          "net": 0.07029742544952719,
+          "headroom_bp": 52.97425449527188,
+          "volatility": 0.09860460428175478,
+          "turnover": 0.24999999999999997,
+          "worst_12m": -0.15659839864581382,
+          "worst_year": 2022,
+          "worst_year_return": -0.13126131402100324,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 41,
+      "approval_diagnostic": null,
+      "window_shift_pp": 20.000000000000007,
+      "decision": "PILOT: paper only; live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": true,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "S9 defined: 12-month loss <= 10%": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 10,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.032236966861347166,
+          "cost": 0.0005,
+          "net": 0.031736966861347166,
+          "headroom_bp": -332.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": false
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.033318978879725895,
+          "cost": 0.0009255624548350997,
+          "net": 0.0323934164248908,
+          "headroom_bp": -326.06583575109204,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": false
+          },
+          "pass": false
+        },
+        "Constrained": null
+      },
+      "feasible_grid_mixes": 0,
+      "approval_diagnostic": {
+        "weights": {
+          "BIL": 0.6,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VT": 0.4
+        },
+        "gross": 0.0691465163017077,
+        "cost": 0.0006,
+        "net": 0.0685465163017077,
+        "headroom_bp": 35.465163017077,
+        "volatility": 0.06037737717495545,
+        "turnover": 0.6,
+        "worst_12m": -0.08198262861966288,
+        "worst_year": 2022,
+        "worst_year_return": -0.06337218305953622,
+        "rules": {
+          "Long-only and fully invested": true,
+          "Net return proxy >= 6.50%": true,
+          "BIL reserve >= 3%": true,
+          "Turnover <= 25% (policy)": false,
+          "Five-day liquidity >= 90% (assumed)": true,
+          "Direct company exposure <= 8% (ETF exemption)": true,
+          "Worst 12-month loss <= 10% (S9 as defined)": true
+        },
+        "pass": false
+      },
+      "window_shift_pp": null,
+      "decision": "STOP: turnover approval required",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": false,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": true
+      }
+    },
+    "S9 defined + approved transition": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 100,
+        "loss_limit_pct": 10,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.032236966861347166,
+          "cost": 0.0005,
+          "net": 0.031736966861347166,
+          "headroom_bp": -332.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 100% (committee-approved)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": false
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.033318978879725895,
+          "cost": 0.0009255624548350997,
+          "net": 0.0323934164248908,
+          "headroom_bp": -326.06583575109204,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 100% (committee-approved)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 100% (committee-approved)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": false
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.6,
+            "IEF": 0.0,
+            "LQD": 0.0,
+            "VT": 0.4
+          },
+          "gross": 0.0691465163017077,
+          "cost": 0.0006,
+          "net": 0.0685465163017077,
+          "headroom_bp": 35.465163017077,
+          "volatility": 0.06037737717495545,
+          "turnover": 0.6,
+          "worst_12m": -0.08198262861966288,
+          "worst_year": 2022,
+          "worst_year_return": -0.06337218305953622,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 100% (committee-approved)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true,
+            "Worst 12-month loss <= 10% (S9 as defined)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 4,
+      "approval_diagnostic": null,
+      "window_shift_pp": 25.0,
+      "decision": "PILOT: needs committee turnover approval (S7); live allocation 0%",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": true,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": false,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": false
+      }
+    },
+    "Thesis break: equity -7 pp": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": -7,
+        "cost_bp": 10,
+        "reserve_pct": 3,
+        "turnover_cap_pct": 25,
+        "loss_limit_pct": 0,
+        "ief_yield_anchor": false
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.04895228135291571,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.014736966861347161,
+          "cost": 0.0005,
+          "net": 0.01423696686134716,
+          "headroom_bp": -507.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "worst_12m": -0.14530712446565064,
+          "worst_year": 2022,
+          "worst_year_return": -0.1243690081558908,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.03125452048355329,
+          "cost": 0.0009255624548350997,
+          "net": 0.03032895802871819,
+          "headroom_bp": -346.7104197128181,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "worst_12m": -0.021263787843930904,
+          "worst_year": 2022,
+          "worst_year_return": -0.0106987243717739,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% (policy)": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.026147373755478667,
+          "cost": 0.0,
+          "net": 0.026147373755478667,
+          "headroom_bp": -388.5262624452134,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "worst_12m": -0.20761924201552218,
+          "worst_year": 2022,
+          "worst_year_return": -0.17841380198389825,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% (policy)": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": null
+      },
+      "feasible_grid_mixes": 0,
+      "approval_diagnostic": null,
+      "window_shift_pp": null,
+      "decision": "STOP: no grid mix clears the modeled screens",
+      "triggers": {
+        "Net headroom below 15 bp": false,
+        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
+        "Turnover above the 25% policy limit": false,
+        "Worst 12-month historical loss beyond 10% (S9 wording)": false,
+        "DGS10 at or above 5.00% (duration review)": true,
+        "No eligible portfolio (stop)": true
+      }
+    }
+  }
+}

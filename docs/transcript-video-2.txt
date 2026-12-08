@@ -1,0 +1,26 @@
+[0:00]
+I used ChatGPT Codex to build the first version of this app, and Claude, from Anthropic, to add the stress tests, write my changed-input test, and draft my documents and these speaking notes. The analysis and the decision are mine. This is education, not investment advice.
+
+[0:21]
+Here is the architecture. The data folder holds month-end prices for BIL, IEF, LQD and VT, and an ALFRED vintage of the ten-year Treasury yield. Portfolio dot py turns prices into estimates, committee dot py applies the mandate and runs the stresses, and app dot py is the interface. If a data file's hash has changed, the app stops.
+
+[0:48]
+Here, monthly returns become annual estimates: the average return times twelve, and the covariance times twelve.
+
+[0:56]
+Assess scores one portfolio. Turnover is half the sum of weight changes from the sixty-forty start, cost is turnover times the cost rate, and net return is gross minus cost. Each mandate rule becomes a pass or fail.
+
+[1:13]
+Solve tries all one thousand seven hundred seventy-one mixes on a five-point grid and keeps the lowest-volatility one that passes every rule. If none passes, the app says stop.
+
+[1:26]
+These eight tests rebuild the prices from the archive, hand-check the base answer and the 2022 loss, test the stop cases, and confirm the saved output reproduces exactly. All eight pass.
+
+[1:40]
+Next, my Locked Changed-Input Record. Claude wrote this prediction, so it is AI-written, not AI-off, and it was committed in d2966f1 before the run. Raising the BIL floor from three to thirty percent needs at least thirty percent turnover, above the twenty-five percent limit, so it predicted a stop.
+
+[2:03]
+Here is the run. Before, a pilot. After, none eligible and stop, with sixty BIL, forty VT as the approval candidate. The prediction matched.
+
+[2:14]
+The key limitation: expected returns are five-year historical averages, so the code cannot know future returns. That is why I recommend a paper pilot.

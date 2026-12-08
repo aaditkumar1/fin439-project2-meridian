@@ -1,0 +1,14 @@
+[0:00]
+I used ChatGPT Codex to build the first version of this app, and Claude, from Anthropic, to add the stress tests, write my changed-input test, and draft my documents and these speaking notes. The analysis and the decision are mine. This is education, not investment advice.
+
+[0:27]
+My system started as the Lab 15 prototype I checked in Lab 20. It tested only two Meridian rules: a six and a half percent return hurdle and a three percent cash reserve. With ChatGPT's help it picked sixty percent BIL and forty percent VT, and I treated that as the answer.
+
+[0:48]
+The first change came from checking that AI output against rule S7: turnover above twenty-five percent needs committee approval. From the sixty-forty start, I buy sixty points of BIL and sell forty of LQD and twenty of VT. Half of a hundred and twenty is sixty percent turnover. So I rejected it, added turnover and trading costs to the engine, and the answer became twenty-five BIL, twenty-five LQD, fifty VT, with only twelve basis points of cushion.
+
+[1:27]
+The second change came from an AI claim I checked. Claude pointed out that I never tested S9, the CIO's ten percent calendar-year loss wording, and said my mix lost about thirteen point one percent in 2022. Here is the check from the prices file: BIL gained one point four percent, LQD fell seventeen point nine, VT fell eighteen. Weighted twenty-five, twenty-five, fifty, that is minus thirteen point one three. It matched, so I accepted it.
+
+[2:11]
+That changed my thinking more than any code change. I had treated this as an optimization problem; it is really a policy conflict between S7 and S9. If S9 means ten percent, nothing within twenty-five percent turnover passes, and the lowest-risk mix that does is the sixty-forty BIL and VT mix I had rejected, now needing sixty percent turnover and approval. So I recommend a paper pilot with zero live capital, and I ask the committee to define S9 and decide on turnover.

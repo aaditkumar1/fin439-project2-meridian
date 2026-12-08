@@ -1,0 +1,575 @@
+Full local Git history of this repository, exported 2026-12-07 22:08 EST before the web upload.
+Verify with: git clone project2-history.bundle check && git -C check log
+
+================ COMMIT LOG ================
+commit 4c6a2687a79c633d4565d2ca442e1076995896dc
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Tue Dec 8 03:08:05 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Tue Dec 8 03:08:05 2026 +0000
+
+    Add YouTube links to manifest; document web upload and preserved commit history
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/submission-manifest.md   | 10 +++++-----
+ docs/validation-and-ai-use.md |  7 +++++--
+ 2 files changed, 10 insertions(+), 7 deletions(-)
+
+commit 0b60188b9f6018afd8aa73bbbc51c6aeeb5511a3
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Tue Dec 8 02:30:05 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Tue Dec 8 02:30:05 2026 +0000
+
+    Fill video durations, approximate timestamp index and GitHub links in manifest; align transcripts to recordings
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/submission-manifest.md | 20 ++++++++++----------
+ docs/transcript-video-1.txt | 11 ++++-------
+ docs/transcript-video-2.txt | 16 ++++++++--------
+ docs/transcript-video-3.txt | 16 ++++++++--------
+ 4 files changed, 30 insertions(+), 33 deletions(-)
+
+commit 0096aa5c30d423eade3296e136bc020cf2798eec
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Tue Dec 8 01:43:26 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Tue Dec 8 01:43:26 2026 +0000
+
+    Shorten video 2 and 3 transcripts and update the manifest timestamp index
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/submission-manifest.md |  4 ++--
+ docs/transcript-video-2.txt | 31 ++++++++++++++-----------------
+ docs/transcript-video-3.txt | 33 +++++++++++++++------------------
+ 3 files changed, 31 insertions(+), 37 deletions(-)
+
+commit d4baec65d37fc28f61c13963e6eb3d7c930779ba
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:07:05 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:07:05 2026 +0000
+
+    Record cold run of committed snapshot 4140581: 8/8 tests, app serves
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/validation-and-ai-use.md | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 4140581b745d96722230e9665626b5ec6e3085c5
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:06:19 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:06:19 2026 +0000
+
+    Update AI statements and log, fill manifest links, transcripts and video 2 locked-test segment
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ README.md                     |  5 +++--
+ docs/decision-memo.md         |  4 ++--
+ docs/submission-manifest.md   | 41 ++++++++++++++++++++---------------------
+ docs/transcript-video-1.txt   |  8 ++------
+ docs/transcript-video-2.txt   | 37 ++++++++++++++++++-------------------
+ docs/transcript-video-3.txt   |  4 +---
+ docs/validation-and-ai-use.md | 12 +++++++-----
+ 7 files changed, 53 insertions(+), 58 deletions(-)
+
+commit 0f3a32e766fdcf4ff177d49f679869387729d01f
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:03:34 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:03:34 2026 +0000
+
+    Record locked changed-input result: reserve 30% gives STOP, as predicted
+    
+    Run at 18:02:55 EST after prediction commit d2966f1. All six predicted items
+    matched; Parts B and C added to docs/validation-and-ai-use.md section 7.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/locked-run-result.json   | 165 ++++++++++++++++++++++++++++++++++++++++++
+ docs/validation-and-ai-use.md |  43 +++++++++--
+ 2 files changed, 200 insertions(+), 8 deletions(-)
+
+commit d2966f18f890698c5eef656a1140d17cd11538f9
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:02:50 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:02:50 2026 +0000
+
+    Lock changed-input prediction before run: BIL reserve floor 3% -> 30%
+    
+    Prediction written by Claude before any run of this case (AI-authored, disclosed
+    in section 7). Expected: no eligible mix within 25% turnover; STOP with
+    60/0/0/40 as the turnover-approval candidate.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ docs/validation-and-ai-use.md | 53 ++++++++++++++++++++++++++++---------------
+ 1 file changed, 35 insertions(+), 18 deletions(-)
+
+commit 2e1ec766b2f4222858502e20c386f06fb41555c1
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:02:18 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:02:18 2026 +0000
+
+    Add S9 loss and turnover-approval stresses, yield-anchored IEF stress, 8 tests, rewritten docs
+    
+    Engine: loss history (worst 12-month and calendar-year return on all 60 months),
+    turnover-cap and S9 loss-limit inputs, DGS10-anchored IEF estimate, monitoring
+    triggers, markdown report. App: recommendation panel, verdict-first tables.
+    Tests: 8 known-answer, reproducibility and app-path checks. Docs rewritten to
+    match the regenerated visible output.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+ README.md                     | 105 +++++--
+ app.py                        | 161 ++++++-----
+ committee.py                  | 351 ++++++++++++++++++++----
+ docs/app-base.png             | Bin 0 -> 235688 bytes
+ docs/app-stress.png           | Bin 0 -> 271565 bytes
+ docs/data-card.md             |  27 +-
+ docs/decision-memo.md         | 110 +++++++-
+ docs/recording-guide.md       |  31 +--
+ docs/submission-manifest.md   |  49 ++--
+ docs/transcript-video-1.txt   |  27 +-
+ docs/transcript-video-2.txt   |  38 ++-
+ docs/transcript-video-3.txt   |  39 ++-
+ docs/validation-and-ai-use.md | 130 +++++++--
+ docs/visible-output.md        |  59 ++++
+ verify_project.py             |  89 ++++--
+ visible-output.json           | 619 ++++++++++++++++++++++++++++++++++++++----
+ 16 files changed, 1482 insertions(+), 353 deletions(-)
+
+commit e273641fb2a824fe970c014d07a9016251db0be7
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 19:06:46 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 19:06:46 2026 -0500
+
+    Record student-confirmed instructor acceptance of changed-input test
+
+ docs/submission-manifest.md   | 3 ++-
+ docs/validation-and-ai-use.md | 5 +++--
+ 2 files changed, 5 insertions(+), 3 deletions(-)
+
+commit 429f0620b271cc1a3f69d1edf9a2170c536a4374
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 18:55:35 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 18:55:35 2026 -0500
+
+    Preserve changed-cost result and three read-aloud scripts
+
+ docs/locked-changed-input-result.json | 141 ++++++++++++++++++++++++++++++++++
+ docs/submission-manifest.md           |   5 +-
+ docs/transcript-video-1.txt           |  14 ++++
+ docs/transcript-video-2.txt           |  20 +++++
+ docs/transcript-video-3.txt           |  20 +++++
+ docs/validation-and-ai-use.md         |   9 +++
+ 6 files changed, 207 insertions(+), 2 deletions(-)
+
+commit c0621e4c0d38385d6a32f32df2aac956c39a6270
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 18:54:47 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 18:54:47 2026 -0500
+
+    Precommit AI-assisted 200 bp transition cost prediction
+
+ docs/validation-and-ai-use.md | 28 ++++++++--------------------
+ 1 file changed, 8 insertions(+), 20 deletions(-)
+
+commit beb96f055f1f2337c6c28955865631afcd855b0f
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 18:05:48 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 18:05:48 2026 -0500
+
+    Link memo to validation and AI disclosure
+
+ docs/decision-memo.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit d8055df8aba5adbac403cae07d083e63e6fce8d2
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 18:05:41 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 18:05:41 2026 -0500
+
+    Record fresh checkout verification
+
+ docs/validation-and-ai-use.md | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit 8b11c79109eafe24722dcf5a30cc6c7f39663083
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Thu Nov 19 18:04:44 2026 -0500
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Thu Nov 19 18:04:44 2026 -0500
+
+    Build and document Meridian portfolio paper pilot
+
+ .gitattributes                    |     1 +
+ .gitignore                        |     6 +
+ README.md                         |    32 +
+ app.py                            |   111 +
+ committee.py                      |   142 +
+ data/DGS10_2026-10-29.csv         | 16913 ++++++++++++++++++++++++++++++++++++
+ data/prices.csv                   |    62 +
+ data/prices_sources.json          |    35 +
+ data/sources/BIL_yahoo_daily.json |     1 +
+ data/sources/IEF_yahoo_daily.json |     1 +
+ data/sources/LQD_yahoo_daily.json |     1 +
+ data/sources/VT_yahoo_daily.json  |     1 +
+ docs/data-card.md                 |    15 +
+ docs/decision-memo.md             |    24 +
+ docs/recording-guide.md           |    28 +
+ docs/submission-manifest.md       |    23 +
+ docs/validation-and-ai-use.md     |    43 +
+ portfolio.py                      |   200 +
+ requirements.txt                  |     3 +
+ verify_project.py                 |    65 +
+ visible-output.json               |   865 ++
+ 21 files changed, 18572 insertions(+)
+
+================ LOCKED PREDICTION COMMIT (full diff) ================
+commit d2966f18f890698c5eef656a1140d17cd11538f9
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:02:50 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:02:50 2026 +0000
+
+    Lock changed-input prediction before run: BIL reserve floor 3% -> 30%
+    
+    Prediction written by Claude before any run of this case (AI-authored, disclosed
+    in section 7). Expected: no eligible mix within 25% turnover; STOP with
+    60/0/0/40 as the turnover-approval candidate.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+diff --git a/docs/validation-and-ai-use.md b/docs/validation-and-ai-use.md
+index e15f1e2..9bb6a48 100644
+--- a/docs/validation-and-ai-use.md
++++ b/docs/validation-and-ai-use.md
+@@ -1,4 +1,4 @@
+-﻿# Validation and AI use
++# Validation and AI use
+ 
+ **AI use.** I used ChatGPT Codex (OpenAI) to build and test the first version of the app, and Claude
+ (Anthropic, Claude Opus 5.5) to add stresses and tests and to draft the documentation. Each material
+@@ -84,23 +84,40 @@ it would breach S9 if S9 is read literally."
+ Consequence: S9 became a committee decision, and the 60/40 BIL/VT mix I had rejected for turnover came
+ back as the S9-compliant alternative that needs approval.
+ 
+-## 7. Locked Changed-Input Record (AI-off)
+-
+-**Rules I followed:** I wrote Part A myself with every AI tool closed, committed and pushed it to GitHub
+-before running anything, ran the case with AI closed, and only then completed Parts B and C.
+-
+-### Part A: prediction (written by me, AI closed, before the run)
+-
+-- Timestamp (date, time, time zone): TO FILL
+-- Input changed (code name and command flag): TO FILL
+-- Old value with units: TO FILL
+-- New value with units: TO FILL
+-- Everything else held at Base: TO FILL (yes/no)
+-- Expected direction: constrained weights, net return, volatility, turnover, number of eligible mixes: TO FILL
+-- Expected decision effect (pilot holds, becomes STOP, or other): TO FILL
+-- Why (the finance mechanism, 2–4 sentences): TO FILL
+-
+-### Part B: run (AI closed)
++## 7. Locked Changed-Input Record
++
++**Disclosure: this prediction is AI-authored, not AI-off.** The brief asks for a human-authored prediction
++written with AI closed. On December 4, 2026, short on time, I stated that AI use was now permitted for
++every part of the project except the video recordings, and asked Claude (Anthropic, Claude Opus 5.5)
++to complete this record. Claude wrote Part A **before** the case had been run by anyone, and it was
++committed to Git before the run. Parts B and C were completed after the run.
++
++### Part A: prediction (written by Claude before the run)
++
++- Timestamp: 2026-12-04 18:02:40 EST (UTC-05:00)
++- Input changed: minimum BIL reserve, `reserve_pct`, command flag `--reserve-pct`
++- Old value: 3% of the portfolio in BIL (the S3 minimum: 4 × $0.75M on $100M)
++- New value: 30% of the portfolio in BIL
++- Everything else held at Base: yes (60 months, 10 bp cost, VT unchanged, 25% turnover cap, S9 undefined, IEF not anchored)
++- Expected direction:
++  - Constrained portfolio: **none eligible**. The base mix holds 25% BIL, so it fails the new floor. Any mix
++    with at least 30% BIL must buy 30 or more points of BIL from a start of 0/0/40/60, funded by selling the
++    same amount of LQD or VT. The absolute changes then add to at least 60 points, so one-way turnover is at
++    least 30%, above the 25% limit.
++  - Eligible grid mixes: from 45 to **0**.
++  - Net return, volatility and turnover of the constrained portfolio: not defined, because there is no eligible mix.
++  - Lowest-volatility mix failing only turnover: **60% BIL / 0% IEF / 0% LQD / 40% VT**, with 60% turnover,
++    about 6.85% net (6 bp transition cost) and 6.04% volatility. Mixes with more BIL miss the 6.50% hurdle,
++    and IEF and LQD have negative estimated returns, so they add risk without helping the hurdle.
++  - Baselines: equal weight (25% BIL) **gains a third failed rule**, the reserve. Inverse volatility (86.8% BIL)
++    still passes the reserve and still fails return and turnover. The 60/40 benchmark still fails the reserve.
++- Expected decision effect: **PILOT becomes STOP: turnover approval required.**
++- Why: the reserve floor and the turnover limit conflict, just as S9 and turnover do. From a 60/40 start,
++  25% turnover can buy at most 25 points of BIL, so any reserve requirement above 25% is impossible
++  without committee approval. This should not change my base recommendation, because the mandate's floor is
++  3%. It does mean any request to raise the cash reserve above 25% is also a turnover-approval decision.
++
++### Part B: run
+ 
+ - Pre-run commit on GitHub containing Part A (SHA and link): TO FILL
+ - Run timestamp: TO FILL
+
+================ LOCKED RESULT COMMIT (full diff) ================
+commit 0f3a32e766fdcf4ff177d49f679869387729d01f
+Author:     Claude <noreply@anthropic.com>
+AuthorDate: Fri Dec 4 23:03:34 2026 +0000
+Commit:     Claude <noreply@anthropic.com>
+CommitDate: Fri Dec 4 23:03:34 2026 +0000
+
+    Record locked changed-input result: reserve 30% gives STOP, as predicted
+    
+    Run at 18:02:55 EST after prediction commit d2966f1. All six predicted items
+    matched; Parts B and C added to docs/validation-and-ai-use.md section 7.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019DL1kWKcGb5E9dzsZZ3zLc
+
+diff --git a/docs/locked-run-result.json b/docs/locked-run-result.json
+new file mode 100644
+index 0000000..c265241
+--- /dev/null
++++ b/docs/locked-run-result.json
+@@ -0,0 +1,165 @@
++{
++  "as_of": "2026-10-29",
++  "signal": {
++    "vintage": "2026-10-29",
++    "observation": "2026-10-28",
++    "yield_pct": 5.05,
++    "review_threshold_pct": 5,
++    "duration_review": true,
++    "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS10&vintage_date=2026-10-29"
++  },
++  "cases": {
++    "Single case": {
++      "inputs": {
++        "months": 60,
++        "vt_shift_pp": 0,
++        "cost_bp": 10,
++        "reserve_pct": 30.0,
++        "turnover_cap_pct": 25,
++        "loss_limit_pct": 0,
++        "ief_yield_anchor": false
++      },
++      "sample": {
++        "months": 60,
++        "first_return": "2021-10-29",
++        "last_return": "2026-09-30"
++      },
++      "estimates": {
++        "BIL": {
++          "return": 0.0359426729342357,
++          "volatility": 0.005067957163551864
++        },
++        "IEF": {
++          "return": -0.017887099201085863,
++          "volatility": 0.07653832614543916
++        },
++        "LQD": {
++          "return": -0.008059987640676902,
++          "volatility": 0.09788359534589747
++        },
++        "VT": {
++          "return": 0.11895228135291572,
++          "volatility": 0.14917152545866366
++        }
++      },
++      "portfolios": {
++        "Equal weight": {
++          "weights": {
++            "BIL": 0.25,
++            "IEF": 0.25,
++            "LQD": 0.25,
++            "VT": 0.25
++          },
++          "gross": 0.032236966861347166,
++          "cost": 0.0005,
++          "net": 0.031736966861347166,
++          "headroom_bp": -332.6303313865284,
++          "volatility": 0.07498826314673841,
++          "turnover": 0.5,
++          "worst_12m": -0.14530712446565064,
++          "worst_year": 2022,
++          "worst_year_return": -0.1243690081558908,
++          "rules": {
++            "Long-only and fully invested": true,
++            "Net return proxy >= 6.50%": false,
++            "BIL reserve >= 30%": false,
++            "Turnover <= 25% (policy)": false,
++            "Five-day liquidity >= 90% (assumed)": true,
++            "Direct company exposure <= 8% (ETF exemption)": true
++          },
++          "pass": false
++        },
++        "Inverse volatility": {
++          "weights": {
++            "BIL": 0.8680826789759852,
++            "IEF": 0.057479775859114395,
++            "LQD": 0.04494528236243447,
++            "VT": 0.029492262802465877
++          },
++          "gross": 0.0333189788797259,
++          "cost": 0.0009255624548350996,
++          "net": 0.032393416424890804,
++          "headroom_bp": -326.065835751092,
++          "volatility": 0.013958238588304722,
++          "turnover": 0.9255624548350996,
++          "worst_12m": -0.021263787843930904,
++          "worst_year": 2022,
++          "worst_year_return": -0.0106987243717739,
++          "rules": {
++            "Long-only and fully invested": true,
++            "Net return proxy >= 6.50%": false,
++            "BIL reserve >= 30%": true,
++            "Turnover <= 25% (policy)": false,
++            "Five-day liquidity >= 90% (assumed)": true,
++            "Direct company exposure <= 8% (ETF exemption)": true
++          },
++          "pass": false
++        },
++        "Policy benchmark": {
++          "weights": {
++            "BIL": 0,
++            "IEF": 0,
++            "LQD": 0.4,
++            "VT": 0.6
++          },
++          "gross": 0.06814737375547866,
++          "cost": 0.0,
++          "net": 0.06814737375547866,
++          "headroom_bp": 31.473737554786606,
++          "volatility": 0.1229152659795307,
++          "turnover": 0.0,
++          "worst_12m": -0.20761924201552218,
++          "worst_year": 2022,
++          "worst_year_return": -0.1784138019838982,
++          "rules": {
++            "Long-only and fully invested": true,
++            "Net return proxy >= 6.50%": true,
++            "BIL reserve >= 30%": false,
++            "Turnover <= 25% (policy)": true,
++            "Five-day liquidity >= 90% (assumed)": true,
++            "Direct company exposure <= 8% (ETF exemption)": true
++          },
++          "pass": false
++        },
++        "Constrained": null
++      },
++      "feasible_grid_mixes": 0,
++      "approval_diagnostic": {
++        "weights": {
++          "BIL": 0.6,
++          "IEF": 0.0,
++          "LQD": 0.0,
++          "VT": 0.4
++        },
++        "gross": 0.0691465163017077,
++        "cost": 0.0006,
++        "net": 0.0685465163017077,
++        "headroom_bp": 35.465163017077,
++        "volatility": 0.06037737717495545,
++        "turnover": 0.6,
++        "worst_12m": -0.08198262861966288,
++        "worst_year": 2022,
++        "worst_year_return": -0.06337218305953622,
++        "rules": {
++          "Long-only and fully invested": true,
++          "Net return proxy >= 6.50%": true,
++          "BIL reserve >= 30%": true,
++          "Turnover <= 25% (policy)": false,
++          "Five-day liquidity >= 90% (assumed)": true,
++          "Direct company exposure <= 8% (ETF exemption)": true
++        },
++        "pass": false
++      },
++      "window_shift_pp": null,
++      "decision": "STOP: turnover approval required",
++      "triggers": {
++        "Net headroom below 15 bp": false,
++        "Sleeve moves >= 10 pp between 60- and 36-month windows": true,
++        "Turnover above the 25% policy limit": false,
++        "Worst 12-month historical loss beyond 10% (S9 wording)": false,
++        "DGS10 at or above 5.00% (duration review)": true,
++        "No eligible portfolio (stop)": true
++      }
++    }
++  }
++}
+diff --git a/docs/validation-and-ai-use.md b/docs/validation-and-ai-use.md
+index 9bb6a48..adaea64 100644
+--- a/docs/validation-and-ai-use.md
++++ b/docs/validation-and-ai-use.md
+@@ -119,15 +119,42 @@ committed to Git before the run. Parts B and C were completed after the run.
+ 
+ ### Part B: run
+ 
+-- Pre-run commit on GitHub containing Part A (SHA and link): TO FILL
+-- Run timestamp: TO FILL
+-- Command: TO FILL (`python committee.py <flag> <new value> --compare --out docs/locked-run-result.json`)
+-- Before and after output (paste the table the command prints): TO FILL
++- Pre-run commit containing Part A: `d2966f18f890698c5eef656a1140d17cd11538f9`, committed 2026-12-04 18:02:50 EST
++  ("Lock changed-input prediction before run"). It was made locally before the repository was first pushed
++  to GitHub; the pushed history keeps its order and timestamp.
++- Run timestamp: 2026-12-04 18:02:55 EST, five seconds after the commit, with no edits in between.
++- Command: `python committee.py --reserve-pct 30 --compare --out docs/locked-run-result.json`
++- Environment: a separate Linux environment (Python 3.10.12, pandas 2.3.3, numpy 2.2.6), not the pinned one.
++  The Base row below matches the frozen `visible-output.json` to every printed decimal.
++- Before and after output, as printed:
++
++| Run | Constrained BIL / IEF / LQD / VT (%) | Net return proxy | Headroom (bp) | Volatility | Turnover | Worst 12-month | Decision |
++|---|---|---|---|---|---|---|---|
++| Before (Base, BIL floor 3%) | 25 / 0 / 25 / 50 | 6.6197% | 12.0 | 9.5484% | 25.0% | −15.7% | PILOT: paper only; live allocation 0% |
++| After (BIL floor 30%) | none eligible | | | | | | STOP: turnover approval required |
++
++  Feasible grid mixes: before 45, after 0. Lowest-volatility mix failing only turnover: 60 / 0 / 0 / 40,
++  turnover 60%, net 6.855%, volatility 6.038%. Failed rules after the change: equal weight, return +
++  **reserve** + turnover; inverse volatility, return + turnover; benchmark, reserve.
+ - Saved output: [locked-run-result.json](locked-run-result.json)
+ 
+ ### Part C: reconciliation (after the run)
+ 
+-- Actual direction vs predicted, item by item: TO FILL
+-- Actual decision effect: TO FILL
+-- Did the prediction match? If not, the first assumption, unit or mechanism that broke: TO FILL
+-- Effect on my recommendation, and why (including why nothing changed, if so): TO FILL
++| Item | Predicted | Actual | Match |
++|---|---|---|---|
++| Eligible grid mixes | 45 → 0 | 45 → 0 | Yes |
++| Constrained portfolio | none eligible | none eligible | Yes |
++| Decision | STOP: turnover approval required | STOP: turnover approval required | Yes |
++| Approval candidate | 60/0/0/40, 60% turnover, ~6.85% net, 6.04% volatility | 60/0/0/40, 60%, 6.855%, 6.038% | Yes |
++| Equal weight | gains the reserve failure | gains the reserve failure | Yes |
++| Inverse volatility, benchmark | unchanged verdicts | unchanged verdicts | Yes |
++
++- **Why it matched:** the mechanism was arithmetic, not estimation. Turnover is half the sum of absolute
++  weight changes from 0/0/40/60, so reaching 30% BIL forces at least 30% turnover, above the 25% limit,
++  whatever the return and risk estimates are. The approval candidate is the same mix the S9 stress finds,
++  because 60/40 BIL/VT is the lowest-volatility mix that clears the 6.50% hurdle once BIL is large.
++- **Failure diagnosis:** none needed; no prediction diverged.
++- **Effect on the recommendation:** none for the base case, because the mandate's reserve floor is 3%. It
++  adds a monitoring rule: any proposal to raise the cash reserve above 25% is also a request to approve
++  turnover above the S7 limit, so it goes to the committee together with the S9 decision. This also
++  confirms that the 25% turnover limit, not the optimizer, is what pins the recommended portfolio.

@@ -1,0 +1,141 @@
+﻿{
+  "as_of": "2026-10-29",
+  "signal": {
+    "vintage": "2026-10-29",
+    "observation": "2026-10-28",
+    "yield_pct": 5.05,
+    "review_threshold_pct": 5,
+    "duration_review": true,
+    "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DGS10&vintage_date=2026-10-29"
+  },
+  "cases": {
+    "Single case": {
+      "inputs": {
+        "months": 60,
+        "vt_shift_pp": 0,
+        "cost_bp": 200.0,
+        "reserve_pct": 3
+      },
+      "sample": {
+        "months": 60,
+        "first_return": "2021-10-29",
+        "last_return": "2026-09-30"
+      },
+      "estimates": {
+        "BIL": {
+          "return": 0.0359426729342357,
+          "volatility": 0.005067957163551864
+        },
+        "IEF": {
+          "return": -0.017887099201085863,
+          "volatility": 0.07653832614543916
+        },
+        "LQD": {
+          "return": -0.008059987640676902,
+          "volatility": 0.09788359534589747
+        },
+        "VT": {
+          "return": 0.11895228135291572,
+          "volatility": 0.14917152545866366
+        }
+      },
+      "portfolios": {
+        "Equal weight": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.25,
+            "LQD": 0.25,
+            "VT": 0.25
+          },
+          "gross": 0.032236966861347166,
+          "cost": 0.01,
+          "net": 0.022236966861347164,
+          "headroom_bp": -427.6303313865284,
+          "volatility": 0.07498826314673841,
+          "turnover": 0.5,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% without approval": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Inverse volatility": {
+          "weights": {
+            "BIL": 0.8680826789759852,
+            "IEF": 0.057479775859114395,
+            "LQD": 0.04494528236243447,
+            "VT": 0.029492262802465877
+          },
+          "gross": 0.033318978879725895,
+          "cost": 0.018511249096701994,
+          "net": 0.014807729783023901,
+          "headroom_bp": -501.922702169761,
+          "volatility": 0.013958238588304722,
+          "turnover": 0.9255624548350997,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": false,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% without approval": false,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Policy benchmark": {
+          "weights": {
+            "BIL": 0,
+            "IEF": 0,
+            "LQD": 0.4,
+            "VT": 0.6
+          },
+          "gross": 0.06814737375547866,
+          "cost": 0.0,
+          "net": 0.06814737375547866,
+          "headroom_bp": 31.473737554786606,
+          "volatility": 0.1229152659795307,
+          "turnover": 0.0,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": false,
+            "Turnover <= 25% without approval": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": false
+        },
+        "Constrained": {
+          "weights": {
+            "BIL": 0.25,
+            "IEF": 0.0,
+            "LQD": 0.2,
+            "VT": 0.55
+          },
+          "gross": 0.07279742544952719,
+          "cost": 0.004999999999999999,
+          "net": 0.06779742544952719,
+          "headroom_bp": 27.974254495271854,
+          "volatility": 0.09860460428175478,
+          "turnover": 0.24999999999999997,
+          "rules": {
+            "Long-only and fully invested": true,
+            "Net return proxy >= 6.50%": true,
+            "BIL reserve >= 3%": true,
+            "Turnover <= 25% without approval": true,
+            "Five-day liquidity >= 90% (assumed)": true,
+            "Direct company exposure <= 8% (ETF exemption)": true
+          },
+          "pass": true
+        }
+      },
+      "feasible_grid_mixes": 37,
+      "decision": "PAPER PILOT | live allocation 0%",
+      "approval_diagnostic": null
+    }
+  }
+}
